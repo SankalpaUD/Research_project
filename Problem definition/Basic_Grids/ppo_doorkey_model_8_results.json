@@ -1,0 +1,12 @@
+{
+    "env_id": "MiniGrid-DoorKey-8x8-v0",
+    "reward_threshold": 0.95,
+    "eval_freq": 5000,
+    "total_timesteps": 1450000,
+    "pure_training_timesteps": 1450000,
+    "threshold_reached_timesteps": 1449999,
+    "training_time_sec": 7326.952586650848,
+    "final_mean_reward": 0.9686406249999999,
+    "success_rate": 100.0,
+    "average_steps_per_episode": 22.3
+}
